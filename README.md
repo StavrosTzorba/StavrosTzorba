@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-My name is Stavros, and I'm a web developer that creates accessible applications with emphasis on user experience and practicality.
+My name is Stavros, and I'm a web developer that creates accessible applications with emphasis on user experience and practicality. I am also a homelab enthusiast who likes deploying useful open-source applications from others (and some of my own too).
 
 🔭 I’m currently working on an application that allows interactive exploration of complex data structures (such as databases) and performs automatic visualization recommendations that are expressive and effective, based on that data.
 
